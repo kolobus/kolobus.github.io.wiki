@@ -7,6 +7,10 @@ Work is on going. Lessons 0 (server setup), 2 (komodo), 3 (assetchains), 4 (igua
   5. Starting iguana
   6. Adding assetchains dPoW function to iguana
 
+# Lesson 1: Securing and updating server
+
+Soon.
+
 # Lesson 2: Bitcoin
 
 Assuming server was just updated to latest os software, re-checked for security and rebooted. Nothing from our set is running yet. But it was so before, so you had your very first steps in setting this up done and not newbie. We're only updating here.
@@ -24,3 +28,19 @@ First of all, run bitcoin using just `bitcoind &` and validate `bitcoin-cli geti
 - It's good idea to update bitcoin itself (once in a year or so :slightly_smiling_face:) and revew your bitcoin configuration. For example, I highly recommend having `bind=127.0.0.0` and `rpcbind=127.0.0.1` inside `bitcoin.conf` or you will have few terabytes of your banwidth gone to heliping other bitcoin nodes in wild world.
 
 Did it? Ok, from now we can think your bitcoin is working as it should.
+
+# Lesson 3: Updating main komodo instance
+
+Soon.
+
+# Lesson 4: Running assetchains instances
+
+Soon.
+
+# Lesson 5: Starting iguana
+
+Soon.
+
+# Lesson 5: Adding assetchains dPoW function to iguana
+
+Run `./dpowassets` inside komodo/src folder :)
