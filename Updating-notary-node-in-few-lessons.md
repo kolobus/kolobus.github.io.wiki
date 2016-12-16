@@ -1,6 +1,13 @@
 Work is on going. Lessons 0 (server setup), 2 (komodo), 3 (assetchains), 4 (iguana) and 5 (adding assets dpow) coming soon.
 
-# Lesson 1: Bitcoin
+1 lesson: Securing and updating server
+2 lesson: Updating bitcoin
+3 lesson: Updating main komodo instance
+4 lesson: Running assetchains instances
+5 lesson: Starting iguana
+6 lesson: Adding assetchains dPoW function to iguana
+
+# Lesson 2: Bitcoin
 
 Assuming server was just updated to latest os software, re-checked for security and rebooted. Nothing from our set is running yet. But it was so before, so you had your very first steps in setting this up done and not newbie. We're only updating here.
 
