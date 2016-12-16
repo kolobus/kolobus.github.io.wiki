@@ -1,4 +1,4 @@
-Work is on going. Lessons 0 (server setup), 2 (komodo), 3 (assetchains), 4 (iguana) and 5 (adding assets dpow) coming soon.
+Work is ongoing.
 
   1. Securing and updating server
   2. Updating bitcoin
