@@ -53,7 +53,7 @@ You should always have latest code - do `git pull` - this your daily updating st
 
 Verify that you have not messed anything manually inside code tree. If it's so - it's solved by simply doing `git reset --hard` to remove any manual additions and get exactly latest commit. You will not loose anything.
 
-Your belowed txt file named `pubkey.txt` should be in `komodo/src` folder and conain your pubkey (**btcpubkey!**) in form pubkey=yourpubkey. No quotes, no spaces, no remarks and no dead animals:
+Your beloved txt file named `pubkey.txt` should be in `komodo/src` folder and conain your pubkey (**btcpubkey!**) in form pubkey=yourpubkey. No quotes, no spaces, no remarks and no dead animals:
 
     ~/komodo/src$ cat pubkey.txt
     pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec
