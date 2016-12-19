@@ -77,7 +77,9 @@ Now you can fasten your belt and finally start komodo.
 # Lesson 4: Starting komod instance
 
     cd ~/komodo/src
-    ./komodod -notary -gen -genproclimit=4 -pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec -pax -rewind=110000
+    ./komodod -notary -gen -genproclimit=4 \
+    -pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec \
+    -pax -rewind=110000
 
 # Lesson 5: Starting iguana
 
@@ -92,7 +94,7 @@ Now you can fasten your belt and finally start komodo.
     ./assetchains
     ./fiat-cli importprivkey BTCDwif/KMDwif
 
-# Lesson 5: Adding assetchains dPoW function to iguana
+# Lesson 5: Adding assets dPoW
 
     cd ~/komodo/src
    ./dpowassets
