@@ -46,9 +46,38 @@ Also you need to have `txindex=1` in that conf or you will get random bugs. Afte
 
 Did it? Ok, from now we can think your bitcoin is working as it should.
 
-# Lesson 3: Updating main komodo instance
+# Lesson 3: Updating and verifying main komodo instance
 
-Soon.
+Next step will be verify that you have komodo (out main core chain) properly configured and updated. (*No assetchains exist on this step regardless of komodo output*).
+
+First of all you go ~/komodo/src folder and check everything:
+
+You should use exactly `beta` code branch. Do `git fetch && git checkout beta` until you will see `Already on 'beta'`. Than never switch to any other branches. All old branches (`dPoW`, `master`, `dev`) are obsolete for you and must be forgotten.
+
+You should always have latest code - do `git pull` - this your daily updating step. If you see new files (`+'s` and `-'s`) it means it had new code and needs recompile. If you see only branches updates - ignore it.
+
+Verify that you have not messed anything manually inside code tree. If it's so - it's solved by simply doing `git reset --hard` to remove any manual additions and get exactly latest commit. You will not loose anything.
+
+Your belowed txt file named `pubkey.txt` should be in `komodo/src` folder and conain your pubkey (**btcpubkey!**) in form `pubkey=yourpubkey`. No quotes, no spaces, no remarks and no dead animals:
+
+`~/komodo/src$ cat pubkey.txt
+pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec`
+
+Now you can try to compile everything. Command is just `make` or `make -j$(nproc)`. Last wil ltry to use all availible CPU's (nproc) to speed up compile process. This should work without errors if you not ignored recommendation to use `beta` branch.
+
+It's good idea to clean chain files before start if you have not done so in a 1-2 weeks or if you see strange errors after all other checks. You can monitor slack channel #notarynode day by day to see when it's really needed, but if you have missed that moment nobody can tell you if you need resync right now or no (cheers, @ponsea). There is no exact moment in records :) Current chain resync should take no more than 30 minutes unless youre not on SSD. To resync everything go to folder `~/.komodo` and remove everything but files `wallet.dat` and `komodo.conf`.
+
+Dont forget to verify komodo.conf file. There is no more need to keep addnode lines there. Only this lines:
+
+`rpcuser=yourrandomusername
+rpcpassword=youverysecretpasswordyouwillsuddenlyposttoslack
+txindex=1
+bind=127.0.0.1
+rpcbind=127.0.0.1`
+
+Last two lines allow you to keep komodo daemon hidden from outter world. It will be slower on network stuff, but more safe.
+
+Now you can fasten your belt and finally start komodo.
 
 # Lesson 4: Running assetchains instances
 
