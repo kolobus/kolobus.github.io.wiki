@@ -1,12 +1,5 @@
 Work is ongoing.
 
-  1. Securing and updating server
-  2. Updating bitcoin
-  3. Updating main komodo instance
-  4. Running assetchains instances
-  5. Starting iguana
-  6. Adding assetchains dPoW function to iguana
-
 # Lesson 1: Securing and updating server
 
 Soon.
@@ -48,7 +41,7 @@ Also you need to have `txindex=1` in that conf or you will get random bugs. Afte
 
 Did it? Ok, from now we can think your bitcoin is working as it should.
 
-# Lesson 3: Updating and verifying main komodo instance
+# Lesson 3: Updating komodo instance
 
 Next step will be verify that you have komodo (out main core chain) properly configured and updated. (*No assetchains exist on this step regardless of komodo output*).
 
@@ -81,7 +74,7 @@ Last two lines allow you to keep komodo daemon hidden from outter world. It will
 
 Now you can fasten your belt and finally start komodo.
 
-# Lesson 4: Running assetchains instances
+# Lesson 4: Starting komod instance
 
 Soon.
 
