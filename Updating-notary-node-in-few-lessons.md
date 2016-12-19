@@ -36,8 +36,8 @@ It's good idea to update bitcoin itself (once in a year or so :slightly_smiling_
     bind=127.0.0.1
     rpcbind=127.0.0.1
 
-inside `bitcoin.conf` or you will have few terabytes of your banwidth gone to heliping other bitcoin nodes in wild world.
-Also you need to have `txindex=1` in that conf or you will get random bugs. After first time adding this line you *must* do full bitcoin chain rescan.
+inside `bitcoin.conf` or you will have few terabytes of your banwidth gone to helping other bitcoin nodes in wild world.
+Also you need to have `txindex=1` in that conf or you will get random bugs. After first time adding this line you *must* do full bitcoin chain resync.
 
 Did it? Ok, from now we can think your bitcoin is working as it should.
 
