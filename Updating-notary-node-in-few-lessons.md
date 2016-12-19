@@ -39,8 +39,10 @@ You should have a lot of inputs (verify by `bitcoin-cli listunspent`) of exaclty
 **Solution and recommendation:** patience.
 
 It's good idea to update bitcoin itself (once in a year or so :slightly_smiling_face:) and revew your bitcoin configuration. For example, I highly recommend having
-`bind=127.0.0.1
-rpcbind=127.0.0.1`
+
+    bind=127.0.0.1
+    rpcbind=127.0.0.1
+
 inside `bitcoin.conf` or you will have few terabytes of your banwidth gone to heliping other bitcoin nodes in wild world.
 Also you need to have `txindex=1` in that conf or you will get random bugs. After first time adding this line you *must* do full bitcoin chain rescan.
 
@@ -60,8 +62,8 @@ Verify that you have not messed anything manually inside code tree. If it's so -
 
 Your belowed txt file named `pubkey.txt` should be in `komodo/src` folder and conain your pubkey (**btcpubkey!**) in form `pubkey=yourpubkey`. No quotes, no spaces, no remarks and no dead animals:
 
-`~/komodo/src$ cat pubkey.txt
-pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec`
+    ~/komodo/src$ cat pubkey.txt
+    pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec
 
 Now you can try to compile everything. Command is just `make` or `make -j$(nproc)`. Last wil ltry to use all availible CPU's (nproc) to speed up compile process. This should work without errors if you not ignored recommendation to use `beta` branch.
 
@@ -69,11 +71,11 @@ It's good idea to clean chain files before start if you have not done so in a 1-
 
 Dont forget to verify komodo.conf file. There is no more need to keep addnode lines there. Only this lines:
 
-`rpcuser=yourrandomusername`
-`rpcpassword=youverysecretpassword`
-`txindex=1`
-`bind=127.0.0.1`
-`rpcbind=127.0.0.1`
+    rpcuser=yourrandomusername
+    rpcpassword=youverysecretpassword
+    txindex=1
+    bind=127.0.0.1
+    rpcbind=127.0.0.1
 
 Last two lines allow you to keep komodo daemon hidden from outter world. It will be slower on network stuff, but more safe.
 
