@@ -94,7 +94,9 @@ Now you can fasten your belt and finally start komodo.
     ./assetchains
     ./fiat-cli importprivkey BTCDwif/KMDwif
 
-# Lesson 5: Adding assets dPoW
+# Lesson 7: Adding assets dPoW
 
     cd ~/komodo/src
-   ./dpowassets
+    ./dpowassets
+
+Done.
