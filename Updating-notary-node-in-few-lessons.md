@@ -58,9 +58,13 @@ Your beloved txt file named `pubkey.txt` should be in `komodo/src` folder and co
     ~/komodo/src$ cat pubkey.txt
     pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec
 
-Now you can try to compile everything. Command is just `make` or `make -j$(nproc)`. Last wil ltry to use all availible CPU's (nproc) to speed up compile process. This should work without errors if you not ignored recommendation to use `beta` branch.
+Second file (who's future is unclear) is `userhome.txt` in same directory. Nobody knows for sure if it is need or not anymore. Just have it. Inside you should put path to your homedir without leading slash, nothing more:
 
-It's good idea to clean chain files before start if you have not done so in a 1-2 weeks or if you see strange errors after all other checks. You can monitor slack channel #notarynode day by day to see when it's really needed, but if you have missed that moment nobody can tell you if you need resync right now or no. There is no exact moment in records :) Current chain resync should take no more than 30 minutes unless youre not on SSD. To resync everything go to folder `~/.komodo` and remove everything but files `wallet.dat` and `komodo.conf`.
+    `home/kolo`
+
+Now you can try to compile everything. Command is just `make` or `make -j$(nproc)`. Last will try to use all availible CPU's (nproc) to speed up compile process. This should work without errors if you not ignored recommendation to use `beta` branch.
+
+It's good idea to clean chain files before start if you have not done so in a 1-2 weeks or if you see strange errors after all other checks. You can monitor slack channel #notarynode day by day to see when it's really needed. But if you have missed that moment - nobody can tell you if you need resync right now or no. There is no exact moment in records. Current chain resync should take no more than 30 minutes, unless youre not on SSD. To resync - go to folder `~/.komodo` and remove everything but files `wallet.dat` and `komodo.conf`.
 
 Dont forget to verify komodo.conf file. There is no more need to keep addnode lines there. Only this lines:
 
