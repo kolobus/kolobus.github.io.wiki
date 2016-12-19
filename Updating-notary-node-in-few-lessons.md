@@ -53,14 +53,14 @@ You should always have latest code - do `git pull` - this your daily updating st
 
 Verify that you have not messed anything manually inside code tree. If it's so - it's solved by simply doing `git reset --hard` to remove any manual additions and get exactly latest commit. You will not loose anything.
 
-Your belowed txt file named `pubkey.txt` should be in `komodo/src` folder and conain your pubkey (**btcpubkey!**) in form `pubkey=yourpubkey`. No quotes, no spaces, no remarks and no dead animals:
+Your belowed txt file named `pubkey.txt` should be in `komodo/src` folder and conain your pubkey (**btcpubkey!**) in form pubkey=yourpubkey. No quotes, no spaces, no remarks and no dead animals:
 
     ~/komodo/src$ cat pubkey.txt
     pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec
 
 Now you can try to compile everything. Command is just `make` or `make -j$(nproc)`. Last wil ltry to use all availible CPU's (nproc) to speed up compile process. This should work without errors if you not ignored recommendation to use `beta` branch.
 
-It's good idea to clean chain files before start if you have not done so in a 1-2 weeks or if you see strange errors after all other checks. You can monitor slack channel #notarynode day by day to see when it's really needed, but if you have missed that moment nobody can tell you if you need resync right now or no (cheers, @ponsea). There is no exact moment in records :) Current chain resync should take no more than 30 minutes unless youre not on SSD. To resync everything go to folder `~/.komodo` and remove everything but files `wallet.dat` and `komodo.conf`.
+It's good idea to clean chain files before start if you have not done so in a 1-2 weeks or if you see strange errors after all other checks. You can monitor slack channel #notarynode day by day to see when it's really needed, but if you have missed that moment nobody can tell you if you need resync right now or no. There is no exact moment in records :) Current chain resync should take no more than 30 minutes unless youre not on SSD. To resync everything go to folder `~/.komodo` and remove everything but files `wallet.dat` and `komodo.conf`.
 
 Dont forget to verify komodo.conf file. There is no more need to keep addnode lines there. Only this lines:
 
@@ -76,12 +76,23 @@ Now you can fasten your belt and finally start komodo.
 
 # Lesson 4: Starting komod instance
 
-Soon.
+    cd ~/komodo/src
+    ./komodod -notary -gen -genproclimit=4 -pubkey=0287aa4b73988ba26cf6565d815786caf0d2c4af704d7883d163ee89cd9977edec -pax -rewind=110000
 
 # Lesson 5: Starting iguana
 
-Soon.
+    cd ~/SuperNET/iguana
+    cat ./wp_7776     # <-- post this to slack
+    ./m_notary
+
+# Lesson 6: Starting assetchains
+
+    cd ~/komodo/src
+    ./clearassets
+    ./assetchains
+    ./fiat-cli importprivkey BTCDwif/KMDwif
 
 # Lesson 5: Adding assetchains dPoW function to iguana
 
-Run `./dpowassets` inside komodo/src folder :)
+    cd ~/komodo/src
+   ./dpowassets
