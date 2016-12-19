@@ -69,15 +69,11 @@ It's good idea to clean chain files before start if you have not done so in a 1-
 
 Dont forget to verify komodo.conf file. There is no more need to keep addnode lines there. Only this lines:
 
-`rpcuser=yourrandomusername
-
-rpcpassword=youverysecretpasswordyouwillsuddenlyposttoslack
-
+``rpcuser=yourrandomusername
+rpcpassword=youverysecretpassword
 txindex=1
-
 bind=127.0.0.1
-
-rpcbind=127.0.0.1`
+rpcbind=127.0.0.1``
 
 Last two lines allow you to keep komodo daemon hidden from outter world. It will be slower on network stuff, but more safe.
 
