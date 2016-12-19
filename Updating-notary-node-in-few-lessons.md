@@ -60,7 +60,8 @@ Your beloved txt file named `pubkey.txt` should be in `komodo/src` folder and co
 
 Second file (who's future is unclear) is `userhome.txt` in same directory. Nobody knows for sure if it is need or not anymore. Just have it. Inside you should put path to your homedir without leading slash, nothing more:
 
-    `home/kolo`
+    ~/komodo/src$ cat userhome.txt
+    home/kolo
 
 Now you can try to compile everything. Command is just `make` or `make -j$(nproc)`. Last will try to use all availible CPU's (nproc) to speed up compile process. This should work without errors if you not ignored recommendation to use `beta` branch.
 
